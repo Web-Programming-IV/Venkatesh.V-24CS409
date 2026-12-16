@@ -288,6 +288,10 @@ Attach screenshots of successful user registration, login, generated JWT token a
 
 Thus, user authentication using JSON Web Token (JWT) was successfully implemented using Node.js, Express.js and MongoDB. User registration, password encryption, login verification and protected route access were performed successfully.
 
+## Working MERN Implementation
+
+JWT registration/login and request authorization are implemented in [auth.js](<../EXP 1/EventSpot-MERN/server/src/routes/auth.js>) and [auth middleware](<../EXP 1/EventSpot-MERN/server/src/middleware/auth.js>); React auth state is managed in [AuthContext.tsx](<../EXP 1/EventSpot-MERN/src/context/AuthContext.tsx>).
+
 ## Date of Submission
 
 16/12/2026

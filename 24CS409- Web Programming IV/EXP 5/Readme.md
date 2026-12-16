@@ -291,6 +291,10 @@ Attach screenshots of successful form submission and validation error messages d
 
 Thus, form validation and error handling were successfully implemented using React.js. User inputs were validated, appropriate error messages were displayed and successful form submission was performed.
 
+## Working MERN Implementation
+
+Client-side registration and login validation/error messages are implemented in [Register.tsx](<../EXP 1/EventSpot-MERN/src/pages/Register.tsx>) and [Login.tsx](<../EXP 1/EventSpot-MERN/src/pages/Login.tsx>). Server-side credential validation is implemented in [auth.js](<../EXP 1/EventSpot-MERN/server/src/routes/auth.js>).
+
 ## Date of Submission
 
 16/12/2026

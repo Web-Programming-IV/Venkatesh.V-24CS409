@@ -221,5 +221,9 @@ Attach screenshots of the executed REST API requests and responses in Postman an
 
 Thus, REST APIs were successfully developed using Express.js and MongoDB. CRUD operations such as Create, Read, Update and Delete were implemented and tested successfully.
 
+## Working MERN Implementation
+
+The Express event CRUD routes and Mongoose event schema are implemented in [events.js](<../EXP 1/EventSpot-MERN/server/src/routes/events.js>) and [Event.js](<../EXP 1/EventSpot-MERN/server/src/models/Event.js>). The runnable app setup is documented in [EventSpot-MERN](<../EXP 1/EventSpot-MERN/README.md>).
+
 ## Date of Submission
 16/12/2026
