@@ -223,7 +223,7 @@ Thus, REST APIs were successfully developed using Express.js and MongoDB. CRUD o
 
 ## Working MERN Implementation
 
-The Express event CRUD routes and Mongoose event schema are implemented in [events.js](<../EXP 1/EventSpot-MERN/server/src/routes/events.js>) and [Event.js](<../EXP 1/EventSpot-MERN/server/src/models/Event.js>). The runnable app setup is documented in [EventSpot-MERN](<../EXP 1/EventSpot-MERN/README.md>).
+Runnable Express/MongoDB CRUD source is in [REST-API](./REST-API/README.md), including the Mongoose models, event routes, and admin-protected create/update/delete endpoints.
 
 ## Date of Submission
 16/12/2026

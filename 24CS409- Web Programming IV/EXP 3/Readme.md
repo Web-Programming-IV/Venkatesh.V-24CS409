@@ -300,7 +300,7 @@ Thus, the frontend of the EventSpot – Local Event Finder application was succe
 
 ## Working MERN Implementation
 
-The complete React application is in [src](<../EXP 1/EventSpot-MERN/src/>), with API-backed event fetching in [events.ts](<../EXP 1/EventSpot-MERN/src/lib/events.ts>).
+The complete React application files are in [React-Frontend](./React-Frontend/README.md), including the Vite config, TypeScript app source, forms, and API-backed event views.
 
 ## Date of Submission
 

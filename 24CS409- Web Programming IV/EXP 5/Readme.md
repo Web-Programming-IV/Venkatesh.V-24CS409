@@ -293,7 +293,7 @@ Thus, form validation and error handling were successfully implemented using Rea
 
 ## Working MERN Implementation
 
-Client-side registration and login validation/error messages are implemented in [Register.tsx](<../EXP 1/EventSpot-MERN/src/pages/Register.tsx>) and [Login.tsx](<../EXP 1/EventSpot-MERN/src/pages/Login.tsx>). Server-side credential validation is implemented in [auth.js](<../EXP 1/EventSpot-MERN/server/src/routes/auth.js>).
+Runnable React validation and API error handling are in [React-Form-Validation](./React-Form-Validation/README.md), with a form that submits to the JWT authentication API from EXP 4.
 
 ## Date of Submission
 

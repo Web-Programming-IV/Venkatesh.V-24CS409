@@ -290,7 +290,7 @@ Thus, user authentication using JSON Web Token (JWT) was successfully implemente
 
 ## Working MERN Implementation
 
-JWT registration/login and request authorization are implemented in [auth.js](<../EXP 1/EventSpot-MERN/server/src/routes/auth.js>) and [auth middleware](<../EXP 1/EventSpot-MERN/server/src/middleware/auth.js>); React auth state is managed in [AuthContext.tsx](<../EXP 1/EventSpot-MERN/src/context/AuthContext.tsx>).
+Runnable JWT registration/login and protected-profile source are in [JWT-Authentication](./JWT-Authentication/README-JWT.md), including the bcrypt User model and bearer-token middleware.
 
 ## Date of Submission
 
