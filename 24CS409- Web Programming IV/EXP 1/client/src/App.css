@@ -1,0 +1,159 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #070a18, #1c1545, #0f172a);
+}
+
+.card {
+  width: min(900px, 100%);
+  display: flex;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #14172b;
+  box-shadow: 0 0 42px #8b5cf638;
+  color: #fff;
+}
+
+.poster {
+  width: 48%;
+  padding: 48px 38px;
+  background: linear-gradient(160deg, #8b5cf6, #5b21b6, #1e1b4b);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 58px;
+}
+
+.poster h1 {
+  font-size: 38px;
+  line-height: 1.25;
+}
+
+.poster p {
+  color: #ede9fe;
+  line-height: 1.7;
+  margin-top: 18px;
+}
+
+.form-area {
+  width: 52%;
+  padding: 46px 38px;
+}
+
+.form-area h2 {
+  font-size: 29px;
+}
+
+.muted {
+  color: #a5b4fc;
+  font-size: 13px;
+  margin: 10px 0 28px;
+}
+
+.form-area form > label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 9px;
+}
+
+.form-area input:not([type='checkbox']) {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #3f3d56;
+  border-radius: 8px;
+  background: #1e223d;
+  color: white;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.form-area input:focus {
+  border-color: #8b5cf6;
+}
+
+.password {
+  position: relative;
+}
+
+.password input {
+  padding-right: 64px;
+}
+
+.show {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  border: 0;
+  background: none;
+  color: #a78bfa;
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.options a,
+.signup a {
+  color: #a78bfa;
+  text-decoration: none;
+}
+
+.remember {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.submit {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(90deg, #7c3aed, #6366f1);
+  cursor: pointer;
+}
+
+.submit:hover {
+  opacity: 0.94;
+}
+
+.signup {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+@media (max-width: 700px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .poster,
+  .form-area {
+    width: 100%;
+    padding: 30px;
+  }
+
+  .brand {
+    margin-bottom: 25px;
+  }
+
+  .poster h1 {
+    font-size: 29px;
+  }
+}
