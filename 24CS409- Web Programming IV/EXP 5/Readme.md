@@ -291,6 +291,10 @@ Attach screenshots of successful form submission and validation error messages d
 
 Thus, form validation and error handling were successfully implemented using React.js. User inputs were validated, appropriate error messages were displayed and successful form submission was performed.
 
+## Working MERN Implementation
+
+Runnable React validation and API error handling are in [React-Form-Validation](./React-Form-Validation/README.md), with a form that submits to the JWT authentication API from EXP 4.
+
 ## Date of Submission
 
 16/12/2026

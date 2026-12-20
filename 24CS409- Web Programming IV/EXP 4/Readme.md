@@ -288,6 +288,10 @@ Attach screenshots of successful user registration, login, generated JWT token a
 
 Thus, user authentication using JSON Web Token (JWT) was successfully implemented using Node.js, Express.js and MongoDB. User registration, password encryption, login verification and protected route access were performed successfully.
 
+## Working MERN Implementation
+
+Runnable JWT registration/login and protected-profile source are in [JWT-Authentication](./JWT-Authentication/README-JWT.md), including the bcrypt User model and bearer-token middleware.
+
 ## Date of Submission
 
 16/12/2026

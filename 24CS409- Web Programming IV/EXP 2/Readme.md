@@ -221,5 +221,9 @@ Attach screenshots of the executed REST API requests and responses in Postman an
 
 Thus, REST APIs were successfully developed using Express.js and MongoDB. CRUD operations such as Create, Read, Update and Delete were implemented and tested successfully.
 
+## Working MERN Implementation
+
+Runnable Express/MongoDB CRUD source is in [REST-API](./REST-API/README.md), including the Mongoose models, event routes, and admin-protected create/update/delete endpoints.
+
 ## Date of Submission
 16/12/2026

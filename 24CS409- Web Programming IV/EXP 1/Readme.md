@@ -139,6 +139,10 @@ Attach screenshots of the running backend server and React application.
 
 Thus, the MERN Stack and its four components (MongoDB, Express.js, React.js and Node.js) were studied successfully. A basic MERN Stack application was developed to understand frontend and backend communication.
 
+## Working MERN Implementation
+
+The runnable EventSpot MERN application, setup instructions, and complete client/server code are in [EventSpot-MERN](./EventSpot-MERN/README.md).
+
 ## Date of Submission
 
 16/12/2026

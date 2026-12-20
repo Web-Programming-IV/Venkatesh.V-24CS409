@@ -298,6 +298,10 @@ Attach screenshots of the React application running in the browser.
 
 Thus, the frontend of the EventSpot – Local Event Finder application was successfully developed using React.js. Reusable components, state management, event searching and responsive styling were implemented successfully.
 
+## Working MERN Implementation
+
+The complete React application files are in [React-Frontend](./React-Frontend/README.md), including the Vite config, TypeScript app source, forms, and API-backed event views.
+
 ## Date of Submission
 
 16/12/2026
