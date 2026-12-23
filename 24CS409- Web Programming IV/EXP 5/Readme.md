@@ -3,6 +3,9 @@
 ## Title
 Form Validation and Error Handling in React
 
+## Student Details
+- Name: Venkatesh V
+
 ## Aim
 To design and develop a form validation and error handling system using React.js to validate user input, display appropriate error messages and ensure correct data submission in the EventSpot application.
 
@@ -260,8 +263,8 @@ npm run dev
 ```text
 EventSpot Registration
 
-Name: Arun
-Email: arun@example.com
+Name: Venkatesh V
+Email: student@example.com
 Password: ********
 
 [Register]
@@ -275,7 +278,7 @@ Registration Successful!
 EventSpot Registration
 
 Name:
-Email: arunexample.com
+Email: studentexample.com
 Password: 123
 
 [Register]

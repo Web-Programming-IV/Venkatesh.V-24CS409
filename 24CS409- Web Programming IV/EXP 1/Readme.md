@@ -3,6 +3,9 @@
 ## Title
 Introduction to MERN Stack
 
+## Student Details
+- Name: Venkatesh V
+
 ## Aim
 To study and understand the MERN Stack technology and its components used for developing modern, dynamic and responsive web applications.
 

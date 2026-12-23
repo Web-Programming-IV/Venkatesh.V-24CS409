@@ -3,6 +3,9 @@
 ## Title
 Building the Frontend with React
 
+## Student Details
+- Name: Venkatesh V
+
 ## Aim
 To design and develop a responsive frontend application using React.js with reusable components, state management and event handling for the EventSpot – Local Event Finder application.
 

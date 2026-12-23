@@ -3,6 +3,9 @@
 ## Title
 Building REST APIs with Express.js and MongoDB
 
+## Student Details
+- Name: Venkatesh V
+
 ## Aim
 To develop RESTful APIs using Express.js and MongoDB to perform CRUD (Create, Read, Update and Delete) operations on event data.
 

@@ -3,6 +3,9 @@
 ## Title
 User Authentication with JWT (JSON Web Token)
 
+## Student Details
+- Name: Venkatesh V
+
 ## Aim
 To implement secure user registration and login functionality using Node.js, Express.js, MongoDB and JSON Web Token (JWT) for authentication and authorization in the EventSpot application.
 
@@ -276,8 +279,8 @@ Server running on port 5000
 {
     "message": "Authenticated Successfully",
     "user": {
-        "name": "Arun",
-        "email": "arun@example.com"
+        "name": "Venkatesh V",
+        "email": "student@example.com"
     }
 }
 ```
